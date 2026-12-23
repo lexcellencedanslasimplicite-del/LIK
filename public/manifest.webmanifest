@@ -1,0 +1,17 @@
+{
+  "name": "LIKORA",
+  "short_name": "LIKORA",
+  "description": "Chaque like a de la valeur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#741D35",
+  "icons": [
+    {
+      "src": "/likora-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

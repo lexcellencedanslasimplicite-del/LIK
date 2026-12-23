@@ -1,0 +1,16 @@
+{
+  "command": "dev",
+  "root": "C:/Users/pc/Desktop/LIKORA",
+  "configFile": null,
+  "mode": "development",
+  "pid": 8448,
+  "startTime": "win32:639336453253942795",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": [
+      "http://192.168.100.219:5173/"
+    ]
+  }
+}
